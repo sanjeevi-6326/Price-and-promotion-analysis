@@ -1,0 +1,11 @@
+      Sales  revenue_index
+disc                      
+0.05  203.5        19332.5
+0.10  217.8        19597.5
+0.15  213.6        18154.6
+Display
+Featured End of Aisl    213.0
+Featured Middle of A    211.1
+Not Featured            210.8
+ANOVA units by Discount: p = 0.569
+ANOVA units by Display: p = 0.985
